@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T05:56:01Z",
+  "generatedAt": "2026-12-12T05:54:42Z",
   "engine": "PROPERTYBridge Public Data Engine",
   "status": "partial",
   "sources": [
@@ -10,22 +10,22 @@
       "status": "error",
       "records": 2846,
       "statesCovered": 52,
-      "checkedAt": "2026-12-11T05:55:47Z",
+      "checkedAt": "2026-12-12T05:54:30Z",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>; <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>; <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>; <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>; <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
     {
       "id": "chicago-violations",
       "name": "Chicago Building Violations",
-      "status": "ok",
+      "status": "partial",
       "records": 10,
-      "checkedAt": "2026-12-11T05:56:01Z"
+      "checkedAt": "2026-12-12T05:54:42Z"
     },
     {
       "id": "chicago-permits",
       "name": "Chicago Building Permits",
-      "status": "ok",
+      "status": "partial",
       "records": 10,
-      "checkedAt": "2026-12-11T05:56:01Z"
+      "checkedAt": "2026-12-12T05:54:42Z"
     }
   ],
   "records": [
@@ -51261,76 +51261,82 @@
   "chicago": [
     {
       "address": "5802 S May St Chicago IL",
-      "checkedAt": "2026-12-11T05:55:47Z",
+      "checkedAt": "2026-12-12T05:54:30Z",
       "violationsHistoricalMatches": 27,
       "permitsMatches": 0,
       "note": "Counts are exact-address matches in public historical datasets, not a title opinion or a count of currently outstanding violations."
     },
     {
       "address": "7048 S Perry Ave Chicago IL",
-      "checkedAt": "2026-12-11T05:55:47Z",
+      "checkedAt": "2026-12-12T05:54:30Z",
       "violationsHistoricalMatches": 0,
-      "permitsMatches": 2,
+      "permitsMatches": null,
       "note": "Counts are exact-address matches in public historical datasets, not a title opinion or a count of currently outstanding violations."
     },
     {
       "address": "912 W 87th St Chicago IL",
-      "checkedAt": "2026-12-11T05:55:47Z",
+      "checkedAt": "2026-12-12T05:54:30Z",
       "violationsHistoricalMatches": 0,
-      "permitsMatches": 0,
+      "permitsMatches": null,
       "note": "Counts are exact-address matches in public historical datasets, not a title opinion or a count of currently outstanding violations."
     },
     {
       "address": "7357 S Green St Chicago IL",
-      "checkedAt": "2026-12-11T05:55:47Z",
-      "violationsHistoricalMatches": 0,
+      "checkedAt": "2026-12-12T05:54:30Z",
+      "violationsHistoricalMatches": null,
       "permitsMatches": 0,
       "note": "Counts are exact-address matches in public historical datasets, not a title opinion or a count of currently outstanding violations."
     },
     {
       "address": "6421 S Wolcott Ave Chicago IL",
-      "checkedAt": "2026-12-11T05:55:47Z",
+      "checkedAt": "2026-12-12T05:54:30Z",
       "violationsHistoricalMatches": 13,
       "permitsMatches": 0,
       "note": "Counts are exact-address matches in public historical datasets, not a title opinion or a count of currently outstanding violations."
     },
     {
       "address": "7133 S Eggleston Ave Chicago IL",
-      "checkedAt": "2026-12-11T05:55:47Z",
+      "checkedAt": "2026-12-12T05:54:30Z",
       "violationsHistoricalMatches": 0,
-      "permitsMatches": 2,
+      "permitsMatches": null,
       "note": "Counts are exact-address matches in public historical datasets, not a title opinion or a count of currently outstanding violations."
     },
     {
       "address": "9217 S Perry Ave Chicago IL",
-      "checkedAt": "2026-12-11T05:55:47Z",
+      "checkedAt": "2026-12-12T05:54:30Z",
       "violationsHistoricalMatches": 0,
       "permitsMatches": 0,
       "note": "Counts are exact-address matches in public historical datasets, not a title opinion or a count of currently outstanding violations."
     },
     {
       "address": "1541 W Marquette Rd Chicago IL",
-      "checkedAt": "2026-12-11T05:55:47Z",
+      "checkedAt": "2026-12-12T05:54:30Z",
       "violationsHistoricalMatches": 44,
       "permitsMatches": 0,
       "note": "Counts are exact-address matches in public historical datasets, not a title opinion or a count of currently outstanding violations."
     },
     {
       "address": "11931 S Wallace St Chicago IL",
-      "checkedAt": "2026-12-11T05:55:47Z",
+      "checkedAt": "2026-12-12T05:54:30Z",
       "violationsHistoricalMatches": 0,
       "permitsMatches": 0,
       "note": "Counts are exact-address matches in public historical datasets, not a title opinion or a count of currently outstanding violations."
     },
     {
       "address": "12108 S Parnell Ave Chicago IL",
-      "checkedAt": "2026-12-11T05:55:47Z",
+      "checkedAt": "2026-12-12T05:54:30Z",
       "violationsHistoricalMatches": 6,
-      "permitsMatches": 1,
+      "permitsMatches": null,
       "note": "Counts are exact-address matches in public historical datasets, not a title opinion or a count of currently outstanding violations."
     }
   ],
-  "errors": [],
+  "errors": [
+    "HTTP Error 503: Service Unavailable",
+    "HTTP Error 503: Service Unavailable",
+    "HTTP Error 503: Service Unavailable",
+    "HTTP Error 500: Server Error",
+    "The read operation timed out"
+  ],
   "rules": [
     "Automated records are discovery and research signals, not completed due diligence.",
     "HUD REO records do not establish current asking price, assumability, APR, condition, title, taxes or profitability.",
